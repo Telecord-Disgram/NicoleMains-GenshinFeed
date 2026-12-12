@@ -9991,3 +9991,182 @@ https://t.me/team_mew/8178
 2026-12-12 15:00:38,473 [main] INFO: Successfully generated new GitHub App installation token
 2026-12-12 15:00:38,482 [main] INFO: Git authentication configured for repository: Telecord-Disgram/NicoleMains-GenshinFeed
 2026-12-12 15:00:40,682 [main] INFO: Log files to be committed: Disgram.log
+2026-12-12 20:37:14,582 [main] INFO: Successfully pulled latest repository state
+2026-12-12 20:37:14,633 [main] INFO: Repository updated with latest changes
+2026-12-12 20:37:14,635 [main] INFO: Chunked 1 channels into 1 worker groups
+2026-12-12 20:37:14,635 [main] INFO: Starting Waitress WSGI server on port 10000...
+2026-12-12 20:37:14,635 [main] INFO: Disgram bot is running with health check endpoint.
+2026-12-12 20:37:14,636 [main] INFO: Spawning worker 0 for channels: team_mew
+2026-12-12 20:37:15,038 [main] INFO: Serving on http://0.0.0.0:10000
+2026-12-12 20:37:23,938 [main] INFO: cryptg detected, it will be used for encryption
+2026-12-12 20:37:26,338 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2026-12-12 20:37:27,435 [main] INFO: Connecting to 91.108.56.190:443/TcpFull...
+2026-12-12 20:37:27,438 [main] INFO: Connection to 91.108.56.190:443/TcpFull complete!
+2026-12-12 20:37:27,504 [main] INFO: Telethon connected successfully to DC 5 at 91.108.56.190
+2026-12-12 20:37:28,342 [worker-0] INFO: New message sent: https://t.me/team_mew/9088
+2026-12-12 20:37:29,639 [worker-0] INFO: cryptg detected, it will be used for encryption
+2026-12-12 20:37:30,141 [worker-0] INFO: Connecting to 91.108.56.190:443/TcpFull...
+2026-12-12 20:37:30,144 [worker-0] INFO: Connection to 91.108.56.190:443/TcpFull complete!
+2026-12-12 20:37:30,212 [worker-0] INFO: Telethon connected successfully to DC 5 at 91.108.56.190
+2026-12-12 20:37:30,263 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:37:30,274 [worker-0] INFO: File lives in another DC
+2026-12-12 20:37:30,286 [worker-0] INFO: Connecting to 149.154.167.50:443/TcpFull...
+2026-12-12 20:37:32,207 [worker-0] INFO: Connection to 149.154.167.50:443/TcpFull complete!
+2026-12-12 20:37:32,207 [worker-0] INFO: Exporting auth for new borrowed sender in DcOption(id=2, ip_address='149.154.167.50', port=443, ipv6=False, media_only=False, tcpo_only=False, cdn=False, static=False, this_port_only=False, secret=None)
+2026-12-12 20:37:33,331 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:37:33,346 [worker-0] INFO: File lives in another DC
+2026-12-12 20:37:33,734 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:37:33,791 [worker-0] INFO: File lives in another DC
+2026-12-12 20:37:34,053 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:37:34,066 [worker-0] INFO: File lives in another DC
+2026-12-12 20:37:34,308 [worker-0] INFO: Sending message to Discord: https://t.me/team_mew/9088
+2026-12-12 20:37:36,686 [worker-0] INFO: Message sent successfully.
+2026-12-12 20:37:37,303 [worker-0] INFO: New message sent: https://t.me/team_mew/9092
+2026-12-12 20:37:37,340 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:37:37,352 [worker-0] INFO: File lives in another DC
+2026-12-12 20:37:37,560 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:37:37,572 [worker-0] INFO: File lives in another DC
+2026-12-12 20:37:37,763 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:37:37,776 [worker-0] INFO: File lives in another DC
+2026-12-12 20:37:37,972 [worker-0] INFO: Sending message to Discord: https://t.me/team_mew/9092
+2026-12-12 20:37:39,111 [worker-0] INFO: Message sent successfully.
+2026-12-12 20:37:39,801 [worker-0] INFO: New message sent: https://t.me/team_mew/9095
+2026-12-12 20:37:39,834 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:37:39,845 [worker-0] INFO: File lives in another DC
+2026-12-12 20:37:40,033 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:37:40,097 [worker-0] INFO: File lives in another DC
+2026-12-12 20:37:40,289 [worker-0] INFO: Sending message to Discord: https://t.me/team_mew/9095
+2026-12-12 20:37:41,083 [worker-0] INFO: Message sent successfully.
+2026-12-12 20:37:41,710 [worker-0] INFO: New message sent: https://t.me/team_mew/9097
+2026-12-12 20:37:41,739 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:37:41,765 [worker-0] INFO: File lives in another DC
+2026-12-12 20:37:41,985 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:37:41,995 [worker-0] INFO: File lives in another DC
+2026-12-12 20:37:42,221 [worker-0] INFO: Sending message to Discord: https://t.me/team_mew/9097
+2026-12-12 20:37:42,990 [worker-0] INFO: Message sent successfully.
+2026-12-12 20:37:43,607 [worker-0] INFO: New message sent: https://t.me/team_mew/9099
+2026-12-12 20:37:43,650 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:37:43,663 [worker-0] INFO: File lives in another DC
+2026-12-12 20:37:43,875 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:37:43,886 [worker-0] INFO: File lives in another DC
+2026-12-12 20:37:44,095 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:37:44,105 [worker-0] INFO: File lives in another DC
+2026-12-12 20:37:44,314 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:37:44,331 [worker-0] INFO: File lives in another DC
+2026-12-12 20:37:44,542 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:37:44,557 [worker-0] INFO: File lives in another DC
+2026-12-12 20:37:44,769 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:37:44,813 [worker-0] INFO: File lives in another DC
+2026-12-12 20:37:45,024 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:37:45,037 [worker-0] INFO: File lives in another DC
+2026-12-12 20:37:45,245 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:37:45,257 [worker-0] INFO: File lives in another DC
+2026-12-12 20:37:45,470 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:37:45,482 [worker-0] INFO: File lives in another DC
+2026-12-12 20:37:45,695 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:37:45,706 [worker-0] INFO: File lives in another DC
+2026-12-12 20:37:45,920 [worker-0] INFO: Sending message to Discord: https://t.me/team_mew/9099
+2026-12-12 20:37:48,304 [worker-0] INFO: Message sent successfully.
+2026-12-12 20:37:50,152 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-12 20:41:27,932 [main] WARNING: Task queue depth is 1
+2026-12-12 20:42:50,153 [main] INFO: Spawning worker 0 for channels: team_mew
+2026-12-12 20:42:53,033 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2026-12-12 20:42:54,435 [worker-0] INFO: New message sent: https://t.me/team_mew/9109
+2026-12-12 20:42:55,642 [worker-0] INFO: cryptg detected, it will be used for encryption
+2026-12-12 20:42:56,039 [worker-0] INFO: Connecting to 91.108.56.190:443/TcpFull...
+2026-12-12 20:42:56,042 [worker-0] INFO: Connection to 91.108.56.190:443/TcpFull complete!
+2026-12-12 20:42:56,103 [worker-0] INFO: Telethon connected successfully to DC 5 at 91.108.56.190
+2026-12-12 20:42:56,152 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:42:56,167 [worker-0] INFO: File lives in another DC
+2026-12-12 20:42:56,180 [worker-0] INFO: Connecting to 149.154.167.50:443/TcpFull...
+2026-12-12 20:42:58,130 [worker-0] INFO: Connection to 149.154.167.50:443/TcpFull complete!
+2026-12-12 20:42:58,131 [worker-0] INFO: Exporting auth for new borrowed sender in DcOption(id=2, ip_address='149.154.167.50', port=443, ipv6=False, media_only=False, tcpo_only=False, cdn=False, static=False, this_port_only=False, secret=None)
+2026-12-12 20:42:59,111 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:42:59,125 [worker-0] INFO: File lives in another DC
+2026-12-12 20:42:59,672 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:42:59,687 [worker-0] INFO: File lives in another DC
+2026-12-12 20:42:59,933 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:42:59,947 [worker-0] INFO: File lives in another DC
+2026-12-12 20:43:00,212 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:43:00,229 [worker-0] INFO: File lives in another DC
+2026-12-12 20:43:00,553 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:43:00,566 [worker-0] INFO: File lives in another DC
+2026-12-12 20:43:00,810 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:43:00,822 [worker-0] INFO: File lives in another DC
+2026-12-12 20:43:01,089 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:43:01,102 [worker-0] INFO: File lives in another DC
+2026-12-12 20:43:01,347 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:43:01,360 [worker-0] INFO: File lives in another DC
+2026-12-12 20:43:01,594 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:43:01,607 [worker-0] INFO: File lives in another DC
+2026-12-12 20:43:01,864 [worker-0] INFO: Sending message to Discord: https://t.me/team_mew/9109
+2026-12-12 20:43:05,609 [worker-0] INFO: Message sent successfully.
+2026-12-12 20:43:06,212 [worker-0] INFO: New message sent: https://t.me/team_mew/9119
+2026-12-12 20:43:06,248 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:43:06,260 [worker-0] INFO: File lives in another DC
+2026-12-12 20:43:06,494 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:43:06,506 [worker-0] INFO: File lives in another DC
+2026-12-12 20:43:06,763 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:43:06,775 [worker-0] INFO: File lives in another DC
+2026-12-12 20:43:07,011 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:43:07,025 [worker-0] INFO: File lives in another DC
+2026-12-12 20:43:07,242 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:43:07,254 [worker-0] INFO: File lives in another DC
+2026-12-12 20:43:07,508 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:43:07,520 [worker-0] INFO: File lives in another DC
+2026-12-12 20:43:07,740 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:43:07,769 [worker-0] INFO: File lives in another DC
+2026-12-12 20:43:08,005 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:43:08,017 [worker-0] INFO: File lives in another DC
+2026-12-12 20:43:08,260 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:43:08,272 [worker-0] INFO: File lives in another DC
+2026-12-12 20:43:08,514 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:43:08,526 [worker-0] INFO: File lives in another DC
+2026-12-12 20:43:08,772 [worker-0] INFO: Sending message to Discord: https://t.me/team_mew/9119
+2026-12-12 20:43:10,953 [worker-0] INFO: Message sent successfully.
+2026-12-12 20:43:12,632 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-12 20:48:12,633 [main] INFO: Spawning worker 0 for channels: team_mew
+2026-12-12 20:48:15,435 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2026-12-12 20:48:16,343 [worker-0] INFO: New message sent: https://t.me/team_mew/9129
+2026-12-12 20:48:17,741 [worker-0] INFO: cryptg detected, it will be used for encryption
+2026-12-12 20:48:18,133 [worker-0] INFO: Sending message to Discord: https://t.me/team_mew/9129
+2026-12-12 20:48:18,771 [worker-0] INFO: Message sent successfully.
+2026-12-12 20:48:18,781 [worker-0] INFO: New message sent: https://t.me/team_mew/9130
+2026-12-12 20:48:18,782 [worker-0] INFO: Connecting to 91.108.56.190:443/TcpFull...
+2026-12-12 20:48:18,785 [worker-0] INFO: Connection to 91.108.56.190:443/TcpFull complete!
+2026-12-12 20:48:18,890 [worker-0] INFO: Telethon connected successfully to DC 5 at 91.108.56.190
+2026-12-12 20:48:18,937 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:48:18,951 [worker-0] INFO: File lives in another DC
+2026-12-12 20:48:18,964 [worker-0] INFO: Connecting to 149.154.167.50:443/TcpFull...
+2026-12-12 20:48:21,000 [worker-0] INFO: Connection to 149.154.167.50:443/TcpFull complete!
+2026-12-12 20:48:21,000 [worker-0] INFO: Exporting auth for new borrowed sender in DcOption(id=2, ip_address='149.154.167.50', port=443, ipv6=False, media_only=False, tcpo_only=False, cdn=False, static=False, this_port_only=False, secret=None)
+2026-12-12 20:48:22,344 [worker-0] INFO: Sending message to Discord: https://t.me/team_mew/9130
+2026-12-12 20:48:23,378 [worker-0] INFO: Message sent successfully.
+2026-12-12 20:48:23,401 [worker-0] INFO: New message sent: https://t.me/team_mew/9131
+2026-12-12 20:48:23,441 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:48:23,461 [worker-0] INFO: File lives in another DC
+2026-12-12 20:48:32,481 [worker-0] INFO: Sending message to Discord: https://t.me/team_mew/9131
+2026-12-12 20:48:35,665 [worker-0] INFO: Message sent successfully.
+2026-12-12 20:48:37,458 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-12 20:52:27,609 [main] INFO: Got difference for channel 1836303947 updates
+2026-12-12 20:53:37,533 [main] INFO: Spawning worker 0 for channels: team_mew
+2026-12-12 20:53:40,238 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2026-12-12 20:53:41,239 [worker-0] INFO: New message sent: https://t.me/team_mew/9132
+2026-12-12 20:53:42,540 [worker-0] INFO: cryptg detected, it will be used for encryption
+2026-12-12 20:53:42,937 [worker-0] INFO: Connecting to 91.108.56.190:443/TcpFull...
+2026-12-12 20:53:42,940 [worker-0] INFO: Connection to 91.108.56.190:443/TcpFull complete!
+2026-12-12 20:53:42,995 [worker-0] INFO: Telethon connected successfully to DC 5 at 91.108.56.190
+2026-12-12 20:53:43,047 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-12-12 20:53:43,088 [worker-0] INFO: File lives in another DC
+2026-12-12 20:53:43,101 [worker-0] INFO: Connecting to 149.154.167.50:443/TcpFull...
+2026-12-12 20:53:45,354 [worker-0] INFO: Connection to 149.154.167.50:443/TcpFull complete!
+2026-12-12 20:53:45,355 [worker-0] INFO: Exporting auth for new borrowed sender in DcOption(id=2, ip_address='149.154.167.50', port=443, ipv6=False, media_only=False, tcpo_only=False, cdn=False, static=False, this_port_only=False, secret=None)
+2026-12-12 20:53:53,287 [worker-0] INFO: Sending message to Discord: https://t.me/team_mew/9132
+2026-12-12 20:53:56,477 [worker-0] INFO: Message sent successfully.
+2026-12-12 20:53:58,168 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-12 20:58:58,234 [main] INFO: Spawning worker 0 for channels: team_mew
+2026-12-12 20:59:01,046 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2026-12-12 20:59:03,254 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2026-12-12 21:02:13,180 [main] INFO: Background commit triggered by scheduled, committing log changes...
+2026-12-12 21:02:13,188 [main] INFO: Git authentication configured for repository: Telecord-Disgram/NicoleMains-GenshinFeed
+2026-12-12 21:02:14,832 [main] INFO: Log files to be committed: Disgram.log
