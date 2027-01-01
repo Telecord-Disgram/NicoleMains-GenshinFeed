@@ -20672,3 +20672,230 @@ https://t.me/team_mew/9185
 2027-01-01 03:01:30,771 [main] INFO: Successfully generated new GitHub App installation token
 2027-01-01 03:01:30,781 [main] INFO: Git authentication configured for repository: Telecord-Disgram/NicoleMains-GenshinFeed
 2027-01-01 03:01:33,426 [main] INFO: Log files to be committed: Disgram.log
+2027-01-01 09:31:47,845 [main] INFO: Successfully pulled latest repository state
+2027-01-01 09:31:47,846 [main] INFO: Repository updated with latest changes
+2027-01-01 09:31:47,922 [main] INFO: Chunked 1 channels into 1 worker groups
+2027-01-01 09:31:47,923 [main] INFO: Starting Waitress WSGI server on port 10000...
+2027-01-01 09:31:47,923 [main] INFO: Disgram bot is running with health check endpoint.
+2027-01-01 09:31:47,924 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 09:31:48,420 [main] INFO: Serving on http://0.0.0.0:10000
+2027-01-01 09:31:57,023 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 09:31:57,027 [main] INFO: cryptg detected, it will be used for encryption
+2027-01-01 09:32:00,323 [main] INFO: Connecting to 91.108.56.190:443/TcpFull...
+2027-01-01 09:32:00,628 [main] INFO: Connection to 91.108.56.190:443/TcpFull complete!
+2027-01-01 09:32:00,740 [main] INFO: Telethon connected successfully to DC 5 at 91.108.56.190
+2027-01-01 09:32:01,533 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 09:37:01,534 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 09:37:04,530 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 09:37:07,738 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 09:42:07,739 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 09:42:10,623 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 09:42:13,634 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 09:47:13,635 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 09:47:16,619 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 09:47:19,828 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 09:52:19,829 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 09:52:22,831 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 09:52:25,533 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 09:57:25,534 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 09:57:28,323 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 09:57:32,731 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 10:02:32,733 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 10:02:35,828 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 10:02:38,635 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 10:07:38,719 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 10:07:41,430 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 10:07:44,330 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 10:12:44,330 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 10:12:47,319 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 10:12:50,233 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 10:17:50,319 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 10:17:53,629 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 10:17:56,934 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 10:22:57,019 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 10:22:59,934 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 10:23:03,129 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 10:28:03,130 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 10:28:06,123 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 10:28:09,329 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 10:33:09,330 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 10:33:12,522 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 10:33:15,427 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 10:38:15,428 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 10:38:18,535 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 10:38:21,526 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 10:43:01,732 [main] WARNING: Task queue depth is 1
+2027-01-01 10:43:21,527 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 10:43:24,726 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 10:43:27,828 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 10:48:27,829 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 10:48:30,728 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 10:48:33,438 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 10:53:33,520 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 10:53:36,522 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 10:53:39,732 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 10:58:39,733 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 10:58:43,223 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 10:58:46,435 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 11:03:46,520 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 11:03:49,429 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 11:03:52,326 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 11:08:52,327 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 11:08:55,324 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 11:08:58,428 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 11:13:58,429 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 11:14:01,624 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 11:14:04,430 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 11:18:31,708 [main] WARNING: Task queue depth is 1
+2027-01-01 11:19:04,431 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 11:19:07,932 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 11:19:11,331 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 11:24:11,331 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 11:24:14,128 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 11:24:17,325 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 11:29:17,326 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 11:29:20,323 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 11:29:23,334 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 11:34:23,335 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 11:34:26,225 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 11:34:29,128 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 11:39:29,128 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 11:39:32,220 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 11:39:34,926 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 11:44:34,927 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 11:44:37,826 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 11:44:40,633 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 11:49:40,634 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 11:49:43,532 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 11:49:46,338 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 11:54:46,339 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 11:54:49,233 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 11:54:52,135 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 11:59:52,136 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 11:59:54,827 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 11:59:57,738 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 12:04:57,738 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 12:05:00,930 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 12:05:03,634 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 12:10:03,634 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 12:10:06,724 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 12:10:09,730 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 12:15:09,731 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 12:15:12,923 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 12:15:16,435 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 12:20:16,436 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 12:20:19,828 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 12:20:22,735 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 12:25:22,736 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 12:25:25,529 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 12:25:29,028 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 12:30:29,028 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 12:30:32,020 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 12:30:34,925 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 12:35:34,926 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 12:35:37,820 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 12:35:41,228 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 12:40:41,228 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 12:40:44,332 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 12:40:47,832 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 12:45:47,833 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 12:45:50,725 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 12:45:54,126 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 12:50:54,127 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 12:50:57,021 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 12:50:59,827 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 12:55:59,828 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 12:56:03,029 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 12:56:05,820 [worker-0] INFO: New message sent: https://t.me/team_mew/9228
+2027-01-01 12:56:07,252 [worker-0] INFO: cryptg detected, it will be used for encryption
+2027-01-01 12:56:07,724 [worker-0] INFO: Sending message to Discord: https://t.me/team_mew/9228
+2027-01-01 12:56:08,256 [worker-0] INFO: Message sent successfully.
+2027-01-01 12:56:08,319 [worker-0] INFO: New message sent: https://t.me/team_mew/9229
+2027-01-01 12:56:08,320 [worker-0] INFO: Connecting to 91.108.56.190:443/TcpFull...
+2027-01-01 12:56:08,324 [worker-0] INFO: Connection to 91.108.56.190:443/TcpFull complete!
+2027-01-01 12:56:08,399 [worker-0] INFO: Telethon connected successfully to DC 5 at 91.108.56.190
+2027-01-01 12:56:08,443 [worker-0] INFO: Starting direct file download in chunks of 131072 at 0, stride 131072
+2027-01-01 12:56:08,457 [worker-0] INFO: File lives in another DC
+2027-01-01 12:56:08,470 [worker-0] INFO: Connecting to 149.154.175.54:443/TcpFull...
+2027-01-01 12:56:10,724 [worker-0] INFO: Connection to 149.154.175.54:443/TcpFull complete!
+2027-01-01 12:56:10,725 [worker-0] INFO: Exporting auth for new borrowed sender in DcOption(id=1, ip_address='149.154.175.54', port=443, ipv6=False, media_only=False, tcpo_only=False, cdn=False, static=False, this_port_only=False, secret=None)
+2027-01-01 12:56:13,565 [worker-0] INFO: Sending message to Discord: https://t.me/team_mew/9229
+2027-01-01 12:56:14,925 [worker-0] INFO: Message sent successfully.
+2027-01-01 12:56:16,541 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 13:01:16,619 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 13:01:19,428 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 13:01:22,937 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 13:06:23,019 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 13:06:25,826 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 13:06:28,929 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 13:11:28,930 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 13:11:31,632 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 13:11:34,734 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 13:16:34,735 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 13:16:37,723 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 13:16:41,134 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 13:21:41,219 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 13:21:43,931 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 13:21:47,035 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 13:26:47,035 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 13:26:49,729 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 13:26:53,529 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 13:31:53,530 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 13:31:56,532 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 13:31:59,438 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 13:36:59,439 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 13:37:02,421 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 13:37:05,237 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 13:42:05,238 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 13:42:08,431 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 13:42:11,624 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 13:47:11,625 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 13:47:14,530 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 13:47:17,931 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 13:52:17,931 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 13:52:20,823 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 13:52:23,738 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 13:57:23,739 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 13:57:26,726 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 13:57:29,538 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 14:02:29,539 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 14:02:32,629 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 14:02:35,528 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 14:07:35,529 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 14:07:38,325 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 14:07:41,534 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 14:12:41,534 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 14:12:45,122 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 14:12:49,228 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 14:17:49,229 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 14:17:52,328 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 14:17:55,630 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 14:22:55,631 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 14:22:58,823 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 14:23:01,732 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 14:28:01,733 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 14:28:04,728 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 14:28:07,733 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 14:33:07,733 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 14:33:10,538 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 14:33:14,026 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 14:37:01,379 [main] WARNING: Task queue depth is 1
+2027-01-01 14:38:14,027 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 14:38:16,827 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 14:38:19,938 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 14:43:20,019 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 14:43:22,825 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 14:43:25,827 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 14:48:25,828 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 14:48:28,633 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 14:48:32,629 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 14:53:32,630 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 14:53:35,538 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 14:53:38,432 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 14:58:38,520 [main] INFO: Spawning worker 0 for channels: team_mew
+2027-01-01 14:58:41,531 [worker-0] INFO: Scraping messages from Telegram channel: team_mew (Attempt 1)
+2027-01-01 14:58:44,328 [main] INFO: Completed full cycle. Sleeping for 300 seconds.
+2027-01-01 15:01:46,538 [main] INFO: Background commit triggered by scheduled, committing log changes...
+2027-01-01 15:01:47,404 [main] INFO: Successfully generated new GitHub App installation token
+2027-01-01 15:01:47,412 [main] INFO: Git authentication configured for repository: Telecord-Disgram/NicoleMains-GenshinFeed
+2027-01-01 15:01:49,606 [main] INFO: Log files to be committed: Disgram.log
